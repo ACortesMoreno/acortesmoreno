@@ -39,4 +39,4 @@ const stack = {
 
 - **Portfolio**: [lacrima.dev](https://lacrima.dev)
 - **LinkedIn**: [Alejandro Cortés Moreno](https://www.linkedin.com/in/alejandro-cort%C3%A9s-moreno/)
-- **Email**: [lacrimadev@gmail.com](mailto:lacrimadev@gmail.com)
+- **Email**: [contact@lacrima.dev](mailto:contact@lacrima.dev)
